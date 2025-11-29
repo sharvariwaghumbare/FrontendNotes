@@ -1,0 +1,134 @@
+Durgasoft
+https://www.youtube.com/@TraversyMedia\
+CodeWithHarry
+Akshay Saini (Namaste JavaScript)
+Programming with Mosh
+Kevin Powell
+GreatStack
+FreeCodeCamp
+MDN Links (Official Docs)
+HTML
+
+https://developer.mozilla.org/en-US/docs/Web/HTML
+
+HTML elements list:
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element
+
+CSS
+
+https://developer.mozilla.org/en-US/docs/Web/CSS
+
+CSS Flexbox guide:
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout/Basic_concepts_of_flexbox
+
+CSS Grid guide:
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
+
+JavaScript
+
+Main JS docs:
+https://developer.mozilla.org/en-US/docs/Web/JavaScript
+
+JavaScript basics (best beginner link):
+https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps
+
+JS DOM:
+https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model
+
+Web APIs
+
+All browser APIs list:
+https://developer.mozilla.org/en-US/docs/Web/API
+
+Responsive Design
+
+https://developer.mozilla.org/en-US/docSs/Learn/CSS/CSS_layout/Responsive_Design
+
+Frontend Tutorials (MDN Learning Area)
+
+https://developer.mozilla.org/en-US/docs/LearnS
+
+===========================================================
+✅ 1. HTML
+
+MDN HTML Guide
+https://developer.mozilla.org/en-US/docs/Web/HTML
+
+List of all HTML tags
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element
+
+✅ 2. CSS
+
+MDN CSS Guide
+https://developer.mozilla.org/en-US/docs/Web/CSS
+
+Flexbox Guide
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout/Basic_concepts_of_flexbox
+
+Grid Guide
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
+
+✅ 3. JavaScript
+
+MDN JavaScript Guide
+https://developer.mozilla.org/en-US/docs/Web/JavaScript
+
+JavaScript Basics
+https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps
+
+DOM Manipulation
+https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model
+
+✅ 4. Tailwind CSS
+
+Official Tailwind Docs
+https://tailwindcss.com/docs
+
+Tailwind Playground (practice online)
+https://play.tailwindcss.com/
+
+✅ 5. Bootstrap
+
+Official Bootstrap Documentation
+https://getbootstrap.com/docs/5.3/getting-started/introduction/
+
+✅ 6. Version Control (Git & GitHub)
+
+Git Official Book
+https://git-scm.com/book/en/v2
+
+GitHub Docs
+https://docs.github.com/en
+
+Git Commands Cheat Sheet
+https://education.github.com/git-cheat-sheet-education.pdf
+
+✅ 7. React.js
+
+Official React Docs
+https://react.dev/
+
+React Tutorial (official hands-on)
+https://react.dev/learn
+
+✅ 8. JavaScript Libraries (Most Important)
+jQuery
+
+https://api.jquery.com/
+
+Axios
+
+https://axios-http.com/docs/intro
+
+Lodash
+
+https://lodash.com/docs/4.17.15
+
+Chart.js
+
+https://www.chartjs.org/docs/latest/
+
+Three.js
+
+https://threejs.org/docs/
+
